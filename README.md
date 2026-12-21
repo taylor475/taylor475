@@ -6,8 +6,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Python     12 mins               █████████████░░░░░░░░░░░░   51.48 %
-Markdown   11 mins               ████████████░░░░░░░░░░░░░   48.52 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
